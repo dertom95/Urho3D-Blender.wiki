@@ -28,4 +28,10 @@ Install experimental urho3d-renderer for linux/windows:
     * path: a filename where urho3d-runtime should export its json-file in which materials,textures and models are exported to be used from within blender. (e.g. [export-dir]/urho3d-components.json )
   * caution: starting the runtime now will crash it because there is no scene to load (see experimentail WIP)
 
-* set the output-path that you already used in the 'add
+  * set the output-path that you already used in the 'additional resource-dir'
+  * check 'Use sub folders' and clcik the magnifier-icon on the right side to pop up the folders. If those are empty, hit the Reset-Path-Icon left from the magnifier-icon
+  * scroll down and check 'Export Urho Prefabs':
+    * Check 'Scene Prefab'
+  * export the scene by hitting the 'Export'-Button
+  * start the runtime
+  * the exporter is setup
