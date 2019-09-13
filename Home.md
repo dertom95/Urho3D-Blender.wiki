@@ -1,12 +1,12 @@
-Install and use experimental urho3d-renderer for linux/windows:
+# Install and use experimental urho3d-renderer for linux/windows:
 
 first some words:
-  * _I want to explicitly underline that all of this is still very experimental. There are tons of things I already want to change and have a lot of ideas I still want to do with this.
+  * I want to explicitly underline that all of this is still very experimental. There are tons of things I already want to change, some things might not work or not as expected and I have a lot of ideas I still want to do with this.
   * There was no real focus on usability
   * always make sure only one runtime is running at once
-  * See this only as a sneak peak,...although it seems to start getting useful
+  * See this only as a sneak peak,...although it seems to start getting useful 
 
-
+Ok, let's get started: 
 * Download [the pack](https://github.com/dertom95/Urho3D-Blender/releases/download/custom-renderer-preview/urho3d-blender.zip) with all dependencies and binaries and unzip it to location you can remember (let's call it unzip-location)
 * install pyzmq in blender's python:
   * usually this is found at: [blender]/2.80/python/bin
