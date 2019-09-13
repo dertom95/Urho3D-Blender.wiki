@@ -35,3 +35,40 @@ Install experimental urho3d-renderer for linux/windows:
   * export the scene by hitting the 'Export'-Button
   * start the runtime
   * the exporter is setup
+
+* using the urho3d-renderer:
+  * In blender's Render-Panel on the very top switch to 'Urho3D'.
+  * On the 3D-Viewport on the top-right at the viewport-shading-icons show the third or fourth one
+    * This will enable viewport rendering of the **last exported scene**
+    * That means changes are only applied on export. (One option for a quite ok workflow is to use the 'Export Data on Save'-Checkbox. At least as long as the export doesn't take to long)
+
+* Materials:
+  * Split the screen
+  * Change the type of one to 'Tree urho3dmaterial'
+    * If that is not present choose the 'Compositor', use 'JSON-Nodes'-Tab on the right panel and hit 'load json'. If that doesn't work, check the upper path (which is the one, where the runtime should have save the json-file). 
+  * Hit 'new' to create a new nodetree
+  * give it a name and hit the fake-user-icon right be side to prevent blender from delete the nodetree if it wasn't referenced on the next load(or save?)
+  * On the canvas:
+    * ALT+A -> Material -> Material
+    * Alt+A -> Material -> Technique
+      * select a technique. ( those are all techniques that were in the sceneloaders resourcepath when it was started. If you want a new technique to be available you have to restart the runtime) e.g. Techniques/Diff.xml (if you want you can connect the technique to the node, but I doesn't have any effect atm)
+    * ALT+A -> Material -> Texture
+      * click the preview-pane and see the available textures(*.jpg,*.png,*.dds are detected). (Those are all textures that where available at startup of the runtime. Textures need to be in a folder named 'Textures')
+      * There is a hot reload mechanism for textures. For this to work in your export-path:
+        * create a folder named 'Textures'
+        * Restart the runtime. From now on all textures you add and remove **should**(!!) be available directly
+  * assign the material
+    * select the 'misc'-tab on the nodetree-view 
+    * select the object that should get the material
+    * In the Material Nodetree's view create a new slot by hitting 'NEW' and select your material-nodetree
+      * If goind to edit-mode you can apply multiple materials to the mesh by selecting the slot and the pressing assign
+
+
+  * Now select the object that should be assigned to this material    
+
+
+
+  * first some words:
+    * _I want to explicitly underline that all of this is still very experimental but good enough for urho3d-fellows to start using ;)_
+    * always make sure only one runtime is running at once
+    * the renderer only shows the last exported state. So if you move an object you need to export the scene for this change to be applied.  
