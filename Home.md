@@ -1,4 +1,11 @@
-Install experimental urho3d-renderer for linux/windows:
+Install and use experimental urho3d-renderer for linux/windows:
+
+first some words:
+  * _I want to explicitly underline that all of this is still very experimental. There are tons of things I already want to change and have a lot of ideas I still want to do with this.
+  * There was no real focus on usability
+  * always make sure only one runtime is running at once
+  * See this only as a sneak peak,...although it seems to start getting useful
+
 
 * Download [the pack](https://github.com/dertom95/Urho3D-Blender/releases/download/custom-renderer-preview/urho3d-blender.zip) with all dependencies and binaries and unzip it to location you can remember (let's call it unzip-location)
 * install pyzmq in blender's python:
@@ -41,6 +48,10 @@ Install experimental urho3d-renderer for linux/windows:
   * On the 3D-Viewport on the top-right at the viewport-shading-icons show the third or fourth one
     * This will enable viewport rendering of the **last exported scene**
     * That means changes are only applied on export. (One option for a quite ok workflow is to use the 'Export Data on Save'-Checkbox. At least as long as the export doesn't take to long)
+    * **IMPORTANT**: If you need to **restart the runtime**:
+      * before using the render view again: change the renderengine to something != urho3d and back
+      * or change the viewport-shading to solid or wired and back
+      * otherwise the runtime will crash atm
 
 * Materials:
   * Split the screen
@@ -61,14 +72,4 @@ Install experimental urho3d-renderer for linux/windows:
     * select the 'misc'-tab on the nodetree-view 
     * select the object that should get the material
     * In the Material Nodetree's view create a new slot by hitting 'NEW' and select your material-nodetree
-      * If goind to edit-mode you can apply multiple materials to the mesh by selecting the slot and the pressing assign
-
-
-  * Now select the object that should be assigned to this material    
-
-
-
-  * first some words:
-    * _I want to explicitly underline that all of this is still very experimental but good enough for urho3d-fellows to start using ;)_
-    * always make sure only one runtime is running at once
-    * the renderer only shows the last exported state. So if you move an object you need to export the scene for this change to be applied.  
+      * If going to edit-mode you can apply multiple materials to the mesh by selecting the slot and the pressing assign
