@@ -60,10 +60,10 @@ Ok, let's get started:
   * Hit 'new' to create a new nodetree
   * give it a name and hit the fake-user-icon right be side to prevent blender from delete the nodetree if it wasn't referenced on the next load(or save?)
   * On the canvas:
-    * ALT+A -> Material -> Material
-    * Alt+A -> Material -> Technique
+    * SHIFT+A -> Material -> Material
+    * SHIFT+A -> Material -> Technique
       * select a technique. ( those are all techniques that were in the sceneloaders resourcepath when it was started. If you want a new technique to be available you have to restart the runtime) e.g. Techniques/Diff.xml (if you want you can connect the technique to the node, but I doesn't have any effect atm)
-    * ALT+A -> Material -> Texture
+    * SHIFT+A -> Material -> Texture
       * click the preview-pane and see the available textures(*.jpg,*.png,*.dds are detected). (Those are all textures that where available at startup of the runtime. Textures need to be in a folder named 'Textures')
       * There is a hot reload mechanism for textures. For this to work in your export-path:
         * create a folder named 'Textures'
