@@ -7,7 +7,7 @@ first some words:
   * See this only as a sneak peak,...although it seems to start getting useful 
 
 Ok, let's get started: 
-* Download [the pack](https://github.com/dertom95/Urho3D-Blender/releases/download/custom-renderer-preview/urho3d-blender.zip) with all dependencies and binaries and unzip it to location you can remember (let's call it unzip-location)
+* Download [the latest release](https://github.com/dertom95/Urho3D-Blender/releases) with all dependencies and binaries and unzip it to location you can remember (let's call it unzip-location)
 * install pyzmq in blender's python:
   * usually this is found at: [blender]/2.80/python/bin
   * we now need to install pip (python packagemanager) and install pyzmq with it
